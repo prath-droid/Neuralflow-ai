@@ -1,0 +1,18 @@
+# Node modules
+node_modules/
+
+# Next.js build folder
+.next/
+
+# Build output
+out/
+
+# Environment variables
+.env
+.env.local
+
+# VS Code settings
+.vscode/
+
+# Logs
+npm-debug.log*
