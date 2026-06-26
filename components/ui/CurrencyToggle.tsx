@@ -9,9 +9,11 @@ interface CurrencyToggleProps {
 }
 
 const currencies = Object.entries(PRICING_MATRIX.currencyTariffs).map(
-  ([code, val]) => ({ code: code as CurrencyCode, ...val })
+  ([code, val]) => ({
+    ...val,
+    code: code as CurrencyCode,
+  })
 );
-
 export default function CurrencyToggle({ onChange }: CurrencyToggleProps) {
   const [selected, setSelected] = useState<CurrencyCode>("USD");
   const [open, setOpen] = useState(false);
